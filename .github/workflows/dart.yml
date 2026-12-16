@@ -1,17 +1,6 @@
 name: Dart Binding
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'bindings/dart/**'
-      - 'crates/entidb_ffi/**'
-      - '.github/workflows/dart.yml'
-  pull_request:
-    branches: [main]
-    paths:
-      - 'bindings/dart/**'
-      - 'crates/entidb_ffi/**'
   workflow_dispatch:
     inputs:
       publish:

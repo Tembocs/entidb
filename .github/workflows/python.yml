@@ -1,17 +1,6 @@
 name: Python Binding
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'bindings/python/**'
-      - 'crates/entidb_ffi/**'
-      - '.github/workflows/python.yml'
-  pull_request:
-    branches: [main]
-    paths:
-      - 'bindings/python/**'
-      - 'crates/entidb_ffi/**'
   workflow_dispatch:
     inputs:
       publish:
